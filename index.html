@@ -1,0 +1,2452 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>Latihan Soal Sosiologi Kelas XII - PG</title>
+  <style>
+    :root {
+      --bg-base: #e0e5ec;
+      --bg-surface: #e0e5ec;
+      --text-primary: #2d3748;
+      --text-secondary: #5a677d;
+      --accent: #3b6ef6;
+      --success: #16a34a;
+      --danger: #dc2626;
+      --warning: #d97706;
+      --heart: #e11d48;
+      --shadow-light: #ffffff;
+      --shadow-dark: #a3b1c6;
+      --neu-out: 8px 8px 16px var(--shadow-dark), -8px -8px 16px var(--shadow-light);
+      --neu-out-sm: 4px 4px 8px var(--shadow-dark), -4px -4px 8px var(--shadow-light);
+      --neu-in: inset 5px 5px 10px var(--shadow-dark), inset -5px -5px 10px var(--shadow-light);
+      --neu-in-sm: inset 3px 3px 6px var(--shadow-dark), inset -3px -3px 6px var(--shadow-light);
+      --radius-lg: 22px;
+      --radius-md: 14px;
+      --radius-sm: 10px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: 'Segoe UI', system-ui, -apple-system, BlinkMacSystemFont, Roboto, sans-serif;
+      -webkit-tap-highlight-color: transparent;
+      -webkit-user-select: none;
+      -moz-user-select: none;
+      -ms-user-select: none;
+      user-select: none;
+      -webkit-touch-callout: none;
+    }
+
+    img {
+      -webkit-user-drag: none;
+      user-drag: none;
+      pointer-events: none;
+    }
+
+    @media print {
+      body {
+        display: none !important;
+      }
+    }
+
+    body {
+      background-color: var(--bg-base);
+      color: var(--text-primary);
+      min-height: 100vh;
+      padding: 20px 16px 48px;
+      line-height: 1.6;
+    }
+
+    .container {
+      max-width: 1120px;
+      margin: 0 auto;
+    }
+
+    /* Header */
+    .header {
+      background: var(--bg-surface);
+      box-shadow: var(--neu-out);
+      border-radius: var(--radius-lg);
+      padding: 18px 24px;
+      margin-bottom: 22px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .brand-icon {
+      width: 44px;
+      height: 44px;
+      border-radius: 13px;
+      background: var(--bg-surface);
+      box-shadow: var(--neu-out-sm);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--accent);
+      flex-shrink: 0;
+    }
+
+    .brand-text h1 {
+      font-size: 1.15rem;
+      font-weight: 700;
+      color: var(--text-primary);
+      letter-spacing: -0.01em;
+      line-height: 1.3;
+    }
+
+    .brand-text p {
+      font-size: 0.8rem;
+      color: var(--text-secondary);
+    }
+
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    /* Neumorphic Buttons */
+    .neu-btn {
+      border: none;
+      outline: none;
+      background: var(--bg-surface);
+      color: var(--text-primary);
+      box-shadow: var(--neu-out-sm);
+      border-radius: var(--radius-sm);
+      padding: 10px 14px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 7px;
+      transition: all 0.18s ease;
+    }
+
+    .neu-btn:hover {
+      color: var(--accent);
+      transform: translateY(-1px);
+    }
+
+    .neu-btn:active,
+    .neu-btn.active {
+      box-shadow: var(--neu-in-sm);
+      transform: translateY(0);
+      color: var(--accent);
+    }
+
+    .neu-btn.primary {
+      color: var(--accent);
+    }
+
+    .neu-btn.success {
+      color: var(--success);
+    }
+
+    .neu-btn.danger {
+      color: var(--danger);
+    }
+
+    .neu-btn:disabled {
+      opacity: 0.42;
+      cursor: not-allowed;
+      transform: none;
+    }
+
+    /* Mobile Quick Bar */
+    .mobile-toolbar {
+      display: none;
+    }
+
+    /* Layout Grid */
+    .main-grid {
+      display: grid;
+      grid-template-columns: 1fr 310px;
+      gap: 24px;
+      align-items: start;
+    }
+
+    /* Question Card */
+    .card {
+      background: var(--bg-surface);
+      box-shadow: var(--neu-out);
+      border-radius: var(--radius-lg);
+      padding: 26px;
+    }
+
+    .question-meta {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 18px;
+      padding-bottom: 14px;
+      border-bottom: 1px solid rgba(163, 177, 198, 0.35);
+    }
+
+    .badge {
+      padding: 6px 14px;
+      border-radius: 999px;
+      background: var(--bg-surface);
+      box-shadow: var(--neu-in-sm);
+      font-size: 0.8rem;
+      font-weight: 700;
+      color: var(--accent);
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .topic-tag {
+      font-size: 0.78rem;
+      font-weight: 600;
+      color: var(--text-secondary);
+      padding: 6px 12px;
+      border-radius: 999px;
+      box-shadow: var(--neu-out-sm);
+    }
+
+    .question-text {
+      font-size: 1.05rem;
+      font-weight: 600;
+      color: var(--text-primary);
+      margin-bottom: 22px;
+      line-height: 1.7;
+    }
+
+    .statement-list {
+      margin-top: 12px;
+      padding: 14px 16px;
+      border-radius: 14px;
+      box-shadow: var(--neu-in-sm);
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      font-size: 0.94rem;
+      font-weight: 500;
+      color: var(--text-primary);
+    }
+
+    .statement-row {
+      display: flex;
+      align-items: flex-start;
+      gap: 8px;
+    }
+
+    .statement-roman {
+      font-weight: 700;
+      color: var(--accent);
+      min-width: 30px;
+      flex-shrink: 0;
+    }
+
+    /* Options List */
+    .options-list {
+      display: flex;
+      flex-direction: column;
+      gap: 13px;
+      margin-bottom: 24px;
+    }
+
+    .option-item {
+      background: var(--bg-surface);
+      box-shadow: var(--neu-out-sm);
+      border-radius: var(--radius-md);
+      padding: 13px 16px;
+      display: flex;
+      align-items: center;
+      gap: 13px;
+      cursor: pointer;
+      transition: all 0.18s ease;
+      border: 2px solid transparent;
+      text-align: left;
+      width: 100%;
+    }
+
+    .option-item:hover:not(.locked) {
+      transform: translateX(3px);
+      color: var(--accent);
+    }
+
+    .option-item.selected {
+      box-shadow: var(--neu-in);
+      border-color: rgba(59, 110, 246, 0.45);
+      color: var(--accent);
+    }
+
+    .option-item.correct {
+      box-shadow: var(--neu-in);
+      border-color: rgba(22, 163, 74, 0.55);
+      color: var(--success);
+    }
+
+    .option-item.wrong {
+      box-shadow: var(--neu-in);
+      border-color: rgba(220, 38, 38, 0.55);
+      color: var(--danger);
+    }
+
+    .option-letter {
+      width: 34px;
+      height: 34px;
+      border-radius: 10px;
+      background: var(--bg-surface);
+      box-shadow: var(--neu-out-sm);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 700;
+      font-size: 0.88rem;
+      flex-shrink: 0;
+    }
+
+    .option-item.selected .option-letter,
+    .option-item.correct .option-letter,
+    .option-item.wrong .option-letter {
+      box-shadow: var(--neu-in-sm);
+    }
+
+    .option-label {
+      font-size: 0.95rem;
+      font-weight: 500;
+      flex: 1;
+      word-break: break-word;
+    }
+
+    .option-status-icon {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    /* Ready-to-Submit Banner inside Question Card */
+    .finish-prompt {
+      display: none;
+      margin-bottom: 20px;
+      padding: 16px 18px;
+      border-radius: var(--radius-md);
+      background: var(--bg-surface);
+      box-shadow: var(--neu-out-sm);
+      border: 1.5px solid rgba(22, 163, 74, 0.4);
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .finish-prompt.visible {
+      display: flex;
+      animation: fadeIn 0.25s ease;
+    }
+
+    .finish-prompt-text {
+      font-size: 0.88rem;
+      font-weight: 600;
+      color: var(--text-primary);
+    }
+
+    /* Explanation Box */
+    .explanation-box {
+      display: none;
+      margin-top: 8px;
+      margin-bottom: 22px;
+      padding: 18px;
+      border-radius: var(--radius-md);
+      background: var(--bg-surface);
+      box-shadow: var(--neu-in);
+    }
+
+    .explanation-box.visible {
+      display: block;
+      animation: fadeIn 0.25s ease;
+    }
+
+    .explanation-header {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-weight: 700;
+      font-size: 0.9rem;
+      color: var(--accent);
+      margin-bottom: 10px;
+    }
+
+    .formula-pill {
+      display: inline-block;
+      padding: 6px 12px;
+      margin-bottom: 10px;
+      border-radius: 8px;
+      background: var(--bg-surface);
+      box-shadow: var(--neu-out-sm);
+      font-size: 0.85rem;
+      font-weight: 600;
+      color: var(--text-primary);
+    }
+
+    .explanation-steps {
+      font-size: 0.9rem;
+      color: var(--text-secondary);
+      line-height: 1.65;
+    }
+
+    /* Card Footer Nav */
+    .card-footer {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 10px;
+      padding-top: 16px;
+      border-top: 1px solid rgba(163, 177, 198, 0.35);
+    }
+
+    /* Sidebar */
+    .sidebar {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    .stats-box {
+      background: var(--bg-surface);
+      box-shadow: var(--neu-out);
+      border-radius: var(--radius-lg);
+      padding: 20px;
+    }
+
+    .stats-title {
+      font-size: 0.92rem;
+      font-weight: 700;
+      color: var(--text-primary);
+      margin-bottom: 14px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .stats-title-left {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .drawer-close-mobile {
+      display: none;
+    }
+
+    .progress-track {
+      width: 100%;
+      height: 12px;
+      border-radius: 999px;
+      background: var(--bg-surface);
+      box-shadow: var(--neu-in-sm);
+      overflow: hidden;
+      margin-bottom: 10px;
+    }
+
+    .progress-fill {
+      height: 100%;
+      width: 0%;
+      background: linear-gradient(90deg, #3b6ef6, #60a5fa);
+      border-radius: 999px;
+      transition: width 0.3s ease;
+    }
+
+    .stats-summary {
+      display: flex;
+      justify-content: space-between;
+      font-size: 0.82rem;
+      font-weight: 600;
+      color: var(--text-secondary);
+    }
+
+    .nav-grid {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 10px;
+      margin-top: 12px;
+    }
+
+    .nav-num {
+      height: 38px;
+      border: none;
+      border-radius: 10px;
+      background: var(--bg-surface);
+      box-shadow: var(--neu-out-sm);
+      font-size: 0.82rem;
+      font-weight: 700;
+      color: var(--text-secondary);
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+
+    .nav-num:hover {
+      color: var(--accent);
+    }
+
+    .nav-num.current {
+      box-shadow: var(--neu-in-sm);
+      color: var(--accent);
+      border: 1.5px solid rgba(59, 110, 246, 0.5);
+    }
+
+    .nav-num.answered {
+      color: var(--accent);
+      background: #dce4f2;
+    }
+
+    .nav-num.graded-correct {
+      color: var(--success);
+      box-shadow: var(--neu-in-sm);
+    }
+
+    .nav-num.graded-wrong {
+      color: var(--danger);
+      box-shadow: var(--neu-in-sm);
+    }
+
+    /* Dedicated Result Screen (Lihat Nilai) */
+    .result-screen {
+      display: none;
+      background: var(--bg-surface);
+      box-shadow: var(--neu-out);
+      border-radius: var(--radius-lg);
+      padding: 32px 24px;
+      margin-bottom: 24px;
+      text-align: center;
+    }
+
+    .result-screen.visible {
+      display: block;
+      animation: fadeIn 0.3s ease;
+    }
+
+    .score-circle {
+      width: 132px;
+      height: 132px;
+      margin: 0 auto 16px;
+      border-radius: 50%;
+      background: var(--bg-surface);
+      box-shadow: var(--neu-in);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .score-value {
+      font-size: 2.2rem;
+      font-weight: 800;
+      color: var(--accent);
+      line-height: 1.1;
+    }
+
+    .score-sub {
+      font-size: 0.75rem;
+      font-weight: 700;
+      color: var(--text-secondary);
+      text-transform: uppercase;
+      margin-top: 2px;
+    }
+
+    .grade-predicate {
+      display: inline-block;
+      padding: 6px 16px;
+      border-radius: 999px;
+      box-shadow: var(--neu-out-sm);
+      font-size: 0.85rem;
+      font-weight: 700;
+      color: var(--accent);
+      margin-bottom: 10px;
+    }
+
+    .result-stats-row {
+      display: flex;
+      justify-content: center;
+      gap: 14px;
+      flex-wrap: wrap;
+      margin: 18px 0 24px;
+    }
+
+    .stat-chip {
+      padding: 10px 18px;
+      border-radius: 14px;
+      box-shadow: var(--neu-out-sm);
+      font-size: 0.88rem;
+      font-weight: 700;
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+    }
+
+    .result-actions {
+      display: flex;
+      justify-content: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    /* Welcome & Donation Popup Modal */
+    .popup-overlay {
+      position: fixed;
+      inset: 0;
+      background: rgba(224, 229, 236, 0.82);
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 18px;
+      z-index: 9999;
+      opacity: 0;
+      visibility: hidden;
+      transition: opacity 0.25s ease, visibility 0.25s ease;
+    }
+
+    .popup-overlay.open {
+      opacity: 1;
+      visibility: visible;
+    }
+
+    .popup-card {
+      width: 100%;
+      max-width: 390px;
+      background: var(--bg-surface);
+      box-shadow: 12px 12px 24px var(--shadow-dark), -12px -12px 24px var(--shadow-light);
+      border-radius: 26px;
+      padding: 26px 22px;
+      text-align: center;
+      position: relative;
+      transform: scale(0.95);
+      transition: transform 0.25s ease;
+    }
+
+    .popup-overlay.open .popup-card {
+      transform: scale(1);
+    }
+
+    .popup-close-btn {
+      position: absolute;
+      top: 14px;
+      right: 14px;
+      width: 36px;
+      height: 36px;
+      border-radius: 12px;
+      border: none;
+      background: var(--bg-surface);
+      box-shadow: var(--neu-out-sm);
+      color: var(--text-secondary);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      transition: all 0.18s ease;
+    }
+
+    .popup-close-btn:hover {
+      color: var(--danger);
+    }
+
+    .popup-close-btn:active {
+      box-shadow: var(--neu-in-sm);
+    }
+
+    .popup-badge-love {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 7px;
+      padding: 7px 14px;
+      border-radius: 999px;
+      background: var(--bg-surface);
+      box-shadow: var(--neu-in-sm);
+      font-size: 0.8rem;
+      font-weight: 700;
+      color: var(--text-primary);
+      margin-bottom: 14px;
+      margin-top: 10px;
+    }
+
+    .popup-badge-love svg {
+      color: var(--heart);
+      flex-shrink: 0;
+    }
+
+    .popup-title {
+      font-size: 1.15rem;
+      font-weight: 700;
+      color: var(--text-primary);
+      margin-bottom: 6px;
+    }
+
+    .popup-subtitle {
+      font-size: 0.84rem;
+      color: var(--text-secondary);
+      margin-bottom: 16px;
+    }
+
+    .qr-frame {
+      width: 210px;
+      height: 210px;
+      margin: 0 auto 18px;
+      padding: 12px;
+      border-radius: 20px;
+      background: var(--bg-surface);
+      box-shadow: var(--neu-in);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+    }
+
+    .qr-frame img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      border-radius: 12px;
+      display: block;
+    }
+
+    .qr-fallback {
+      display: none;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      color: var(--text-secondary);
+      font-size: 0.76rem;
+      font-weight: 600;
+      padding: 10px;
+    }
+
+    .popup-action-btn {
+      width: 100%;
+      justify-content: center;
+      padding: 12px 18px;
+      font-size: 0.92rem;
+      color: var(--accent);
+      border-radius: 14px;
+    }
+
+    /* Security Guard Overlay (Anti-Inspect) */
+    .security-shield {
+      position: fixed;
+      inset: 0;
+      z-index: 99999;
+      background: var(--bg-base);
+      display: none;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+      text-align: center;
+    }
+
+    .security-shield.active {
+      display: flex;
+    }
+
+    .security-box {
+      max-width: 380px;
+      padding: 28px 24px;
+      border-radius: 24px;
+      background: var(--bg-surface);
+      box-shadow: var(--neu-out);
+    }
+
+    sup {
+      font-size: 0.72em;
+      line-height: 0;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(6px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* =========================================================
+       MOBILE RESPONSIVE & THUMB-FRIENDLY ERGONOMICS (< 900px)
+       ========================================================= */
+    @media (max-width: 900px) {
+      body {
+        padding: 14px 12px 96px;
+      }
+
+      .header {
+        padding: 14px 16px;
+        border-radius: 18px;
+        margin-bottom: 14px;
+      }
+
+      .brand-icon {
+        width: 40px;
+        height: 40px;
+      }
+
+      .brand-text h1 {
+        font-size: 1.02rem;
+      }
+
+      .brand-text p {
+        font-size: 0.75rem;
+      }
+
+      .header-actions {
+        width: 100%;
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 8px;
+      }
+
+      .header-actions .neu-btn {
+        padding: 9px 8px;
+        font-size: 0.76rem;
+        gap: 5px;
+      }
+
+      .mobile-toolbar {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 10px;
+        background: var(--bg-surface);
+        box-shadow: var(--neu-out-sm);
+        border-radius: 16px;
+        padding: 10px 14px;
+        margin-bottom: 14px;
+      }
+
+      .mobile-progress-info {
+        flex: 1;
+      }
+
+      .mobile-progress-top {
+        display: flex;
+        justify-content: space-between;
+        font-size: 0.76rem;
+        font-weight: 700;
+        color: var(--text-secondary);
+        margin-bottom: 5px;
+      }
+
+      .mobile-progress-bar {
+        height: 8px;
+        border-radius: 999px;
+        background: var(--bg-surface);
+        box-shadow: var(--neu-in-sm);
+        overflow: hidden;
+      }
+
+      .mobile-progress-bar-fill {
+        height: 100%;
+        width: 0%;
+        background: linear-gradient(90deg, #3b6ef6, #60a5fa);
+        border-radius: 999px;
+        transition: width 0.3s ease;
+      }
+
+      .main-grid {
+        grid-template-columns: 1fr;
+        gap: 16px;
+      }
+
+      .card {
+        padding: 18px 16px;
+        border-radius: 18px;
+        box-shadow: 6px 6px 12px var(--shadow-dark), -6px -6px 12px var(--shadow-light);
+      }
+
+      .question-text {
+        font-size: 0.98rem;
+        line-height: 1.65;
+        margin-bottom: 18px;
+      }
+
+      .statement-list {
+        font-size: 0.88rem;
+        padding: 12px 13px;
+      }
+
+      .options-list {
+        gap: 11px;
+        margin-bottom: 16px;
+      }
+
+      .option-item {
+        padding: 12px 13px;
+        gap: 11px;
+        border-radius: 13px;
+      }
+
+      .option-item:hover:not(.locked) {
+        transform: none;
+      }
+
+      .option-letter {
+        width: 30px;
+        height: 30px;
+        font-size: 0.82rem;
+        border-radius: 9px;
+      }
+
+      .option-label {
+        font-size: 0.9rem;
+      }
+
+      .card-footer {
+        position: fixed;
+        bottom: 0;
+        left: 0;
+        right: 0;
+        z-index: 900;
+        background: rgba(224, 229, 236, 0.94);
+        backdrop-filter: blur(10px);
+        -webkit-backdrop-filter: blur(10px);
+        padding: 12px 14px calc(12px + env(safe-area-inset-bottom));
+        border-top: 1px solid rgba(163, 177, 198, 0.45);
+        box-shadow: 0 -4px 16px rgba(163, 177, 198, 0.35);
+        display: grid;
+        grid-template-columns: 1fr 1.1fr 1.15fr;
+        gap: 8px;
+      }
+
+      .card-footer .neu-btn {
+        padding: 11px 8px;
+        font-size: 0.8rem;
+        border-radius: 12px;
+      }
+
+      .sidebar {
+        position: fixed;
+        inset: 0;
+        z-index: 9500;
+        background: rgba(224, 229, 236, 0.85);
+        backdrop-filter: blur(6px);
+        -webkit-backdrop-filter: blur(6px);
+        padding: 16px;
+        justify-content: flex-end;
+        opacity: 0;
+        visibility: hidden;
+        transition: opacity 0.22s ease, visibility 0.22s ease;
+      }
+
+      .sidebar.mobile-open {
+        opacity: 1;
+        visibility: visible;
+      }
+
+      .sidebar .stats-box:first-child {
+        display: none;
+      }
+
+      .sidebar .stats-box:last-child {
+        max-height: 75vh;
+        overflow-y: auto;
+        border-radius: 24px;
+        padding: 20px 16px;
+      }
+
+      .drawer-close-mobile {
+        display: inline-flex;
+        padding: 6px 10px;
+        font-size: 0.78rem;
+      }
+
+      .nav-grid {
+        grid-template-columns: repeat(6, 1fr);
+        gap: 8px;
+      }
+
+      .nav-num {
+        height: 40px;
+        font-size: 0.84rem;
+      }
+    }
+  </style>
+</head>
+<body oncontextmenu="return false;" onselectstart="return false;" ondragstart="return false;">
+  <!-- Security Guard Overlay -->
+  <div class="security-shield" id="securityShield">
+    <div class="security-box">
+      <div class="brand-icon" style="margin: 0 auto 14px; color: var(--danger);">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+          <line x1="12" y1="8" x2="12" y2="12"></line>
+          <line x1="12" y1="16" x2="12.01" y2="16"></line>
+        </svg>
+      </div>
+      <h2 style="font-size: 1.1rem; margin-bottom: 6px;">Akses Inspeksi Dibatasi</h2>
+      <p style="font-size: 0.85rem; color: var(--text-secondary);">
+        Halaman ini dilindungi oleh sistem keamanan Razuhfgkruay. Tutup panel inspeksi untuk melanjutkan latihan.
+      </p>
+    </div>
+  </div>
+
+  <!-- Pop-up Sambutan & QR Donasi -->
+  <div class="popup-overlay" id="welcomePopup" role="dialog" aria-modal="true" aria-labelledby="popupHeading">
+    <div class="popup-card">
+      <button type="button" class="popup-close-btn" id="btnClosePopup" aria-label="Tutup pop-up">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+      </button>
+
+      <div class="popup-badge-love">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+        </svg>
+        <span>Dibuat dengan cinta oleh Razuhfgkruay</span>
+      </div>
+
+      <h2 class="popup-title" id="popupHeading">Dukung Razuhfgkruay</h2>
+      <p class="popup-subtitle">Pindai kode QR di bawah ini jika ingin memberikan sepiring Indomie.</p>
+
+      <div class="qr-frame">
+        <img
+          src="qr-qris.jpeg"
+          alt="QR Code Donasi Razuhfgkruay"
+          draggable="false"
+          onerror="this.style.display='none'; document.getElementById('qrFallbackBox').style.display='flex';"
+        />
+        <div class="qr-fallback" id="qrFallbackBox">
+          <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="3" y="3" width="7" height="7" rx="1"></rect>
+            <rect x="14" y="3" width="7" height="7" rx="1"></rect>
+            <rect x="3" y="14" width="7" height="7" rx="1"></rect>
+            <path d="M14 14h3v3h-3z"></path>
+            <path d="M20 14v3h-3"></path>
+            <path d="M14 20h3"></path>
+            <path d="M20 20h.01"></path>
+          </svg>
+          <span>Letakkan file <strong>qr-qris.jpeg</strong> di folder yang sama</span>
+        </div>
+      </div>
+
+      <button type="button" class="neu-btn popup-action-btn" id="btnStartQuiz">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+          <polyline points="9 18 15 12 9 6"></polyline>
+        </svg>
+        <span>Mulai Latihan Soal</span>
+      </button>
+    </div>
+  </div>
+
+  <div class="container" id="appRoot">
+    <!-- Header -->
+    <header class="header">
+      <div class="brand">
+        <div class="brand-icon" aria-hidden="true">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+            <!-- Orang Kiri -->
+            <circle cx="5.5" cy="8.5" r="2.5"></circle>
+            <path d="M1.5 18.5c0-2.5 1.8-4.5 4-4.5 1.1 0 2.1.5 2.8 1.2-1.1 1-1.8 2.4-1.8 4v.8H1.5v-1.5z"></path>
+            <!-- Orang Kanan -->
+            <circle cx="18.5" cy="8.5" r="2.5"></circle>
+            <path d="M22.5 18.5c0-2.5-1.8-4.5-4-4.5-1.1 0-2.1.5-2.8 1.2 1.1 1 1.8 2.4 1.8 4v.8h5v-1.5z"></path>
+            <!-- Orang Tengah (Utama) -->
+            <circle cx="12" cy="7" r="3"></circle>
+            <path d="M6.8 19.2c0-2.9 2.3-5.2 5.2-5.2s5.2 2.3 5.2 5.2v.8H6.8v-.8z"></path>
+          </svg>
+        </div>
+        <div class="brand-text">
+          <h1>Latihan Sosiologi Kelas XII</h1>
+          <p>50 Soal &amp; Opsi Acak PG &bull; Globalisasi &amp; Era Digital</p>
+        </div>
+      </div>
+
+      <div class="header-actions">
+        <button type="button" class="neu-btn" id="btnOpenDonate" title="Buka QR Donasi & Kredit">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="3" y="3" width="7" height="7" rx="1"></rect>
+            <rect x="14" y="3" width="7" height="7" rx="1"></rect>
+            <rect x="3" y="14" width="7" height="7" rx="1"></rect>
+            <path d="M14 14h3v3h-3z"></path>
+            <path d="M20 14v6h-6"></path>
+          </svg>
+          <span>QR Donasi</span>
+        </button>
+
+        <button type="button" class="neu-btn" id="btnToggleStudy" title="Tampilkan atau sembunyikan kunci & pembahasan">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"></path>
+            <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"></path>
+          </svg>
+          <span id="studyBtnLabel">Pembahasan</span>
+        </button>
+
+        <button type="button" class="neu-btn success" id="btnHeaderGrade">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="20 6 9 17 4 12"></polyline>
+          </svg>
+          <span id="headerGradeLabel">Lihat Nilai</span>
+        </button>
+      </div>
+    </header>
+
+    <!-- Mobile Quick Toolbar -->
+    <div class="mobile-toolbar" id="mobileToolbar">
+      <div class="mobile-progress-info">
+        <div class="mobile-progress-top">
+          <span id="mobileAnsweredLabel">0 / 50 Terjawab</span>
+          <span id="mobilePercentLabel">0%</span>
+        </div>
+        <div class="mobile-progress-bar">
+          <div class="mobile-progress-bar-fill" id="mobileProgressFill"></div>
+        </div>
+      </div>
+      <button type="button" class="neu-btn primary" id="btnOpenNavDrawer">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+          <rect x="3" y="3" width="7" height="7"></rect>
+          <rect x="14" y="3" width="7" height="7"></rect>
+          <rect x="14" y="14" width="7" height="7"></rect>
+          <rect x="3" y="14" width="7" height="7"></rect>
+        </svg>
+        <span>Nomor</span>
+      </button>
+    </div>
+
+    <!-- Dedicated Result Screen (Lihat Nilai) -->
+    <section class="result-screen" id="resultScreen">
+      <div class="score-circle">
+        <span class="score-value" id="scoreValue">0</span>
+        <span class="score-sub">Nilai Akhir</span>
+      </div>
+      <div class="grade-predicate" id="gradePredicate">Evaluasi Selesai</div>
+      <h2 style="font-size: 1.2rem; margin-bottom: 6px;">Rekap Hasil Latihan Soal</h2>
+      <p style="font-size: 0.88rem; color: var(--text-secondary); max-width: 480px; margin: 0 auto;">
+        Kamu telah menyelesaikan sesi latihan. Gunakan tombol di bawah untuk meninjau kunci jawaban beserta pembahasan setiap soal, atau ulangi latihan dengan urutan soal dan pilihan acak baru.
+      </p>
+
+      <div class="result-stats-row">
+        <div class="stat-chip" style="color: var(--success);">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+          <span id="correctCount">0 Benar</span>
+        </div>
+        <div class="stat-chip" style="color: var(--danger);">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+          <span id="wrongCount">0 Salah</span>
+        </div>
+        <div class="stat-chip" style="color: var(--warning);">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><line x1="12" y1="8" x2="12" y2="12"></line><line x1="12" y1="16" x2="12.01" y2="16"></line></svg>
+          <span id="emptyCount">0 Kosong</span>
+        </div>
+      </div>
+
+      <div class="result-actions">
+        <button type="button" class="neu-btn primary" id="btnReviewAnswers">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"></path>
+            <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"></path>
+          </svg>
+          <span>Tinjau Jawaban &amp; Pembahasan</span>
+        </button>
+
+        <button type="button" class="neu-btn danger" id="btnResetFromResult">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="1 4 1 10 7 10"></polyline>
+            <path d="M3.51 15a9 9 0 1 0 2.13-9.36L1 10"></path>
+          </svg>
+          <span>Ulangi &amp; Acak Soal</span>
+        </button>
+      </div>
+    </section>
+
+    <!-- Main Quiz Content -->
+    <main class="main-grid" id="quizMainGrid">
+      <!-- Question Container -->
+      <section class="card">
+        <div class="question-meta">
+          <span class="badge" id="questionBadge">Soal 1 dari 50</span>
+          <span class="topic-tag" id="questionTopic">Konsep Globalisasi</span>
+        </div>
+
+        <div class="question-text" id="questionText"></div>
+
+        <div class="options-list" id="optionsList"></div>
+
+        <!-- Banner otomatis muncul ketika semua soal terjawab / di soal terakhir -->
+        <div class="finish-prompt" id="finishPrompt">
+          <div class="finish-prompt-text" id="finishPromptText">
+            Semua soal telah dijawab. Siap melihat nilai akhir?
+          </div>
+          <button type="button" class="neu-btn success" id="btnPromptSeeScore">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="20 6 9 17 4 12"></polyline>
+            </svg>
+            <span>Lihat Nilai Sekarang</span>
+          </button>
+        </div>
+
+        <div class="explanation-box" id="explanationBox">
+          <div class="explanation-header">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="10"></circle>
+              <line x1="12" y1="16" x2="12" y2="12"></line>
+              <line x1="12" y1="8" x2="12.01" y2="8"></line>
+            </svg>
+            <span>Konsep Kunci &amp; Pembahasan</span>
+          </div>
+          <div class="formula-pill" id="formulaText"></div>
+          <div class="explanation-steps" id="explanationSteps"></div>
+        </div>
+
+        <div class="card-footer">
+          <button type="button" class="neu-btn" id="btnPrev">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="15 18 9 12 15 6"></polyline>
+            </svg>
+            <span>Sebelumnya</span>
+          </button>
+
+          <button type="button" class="neu-btn primary" id="btnCheckSingle">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path>
+              <circle cx="12" cy="12" r="3"></circle>
+            </svg>
+            <span>Kunci &amp; Bahas</span>
+          </button>
+
+          <button type="button" class="neu-btn" id="btnNext">
+            <span id="btnNextLabel">Selanjutnya</span>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="9 18 15 12 9 6"></polyline>
+            </svg>
+          </button>
+        </div>
+      </section>
+
+      <!-- Sidebar Navigator (Drawer on Mobile) -->
+      <aside class="sidebar" id="sidebarDrawer">
+        <div class="stats-box">
+          <div class="stats-title">
+            <div class="stats-title-left">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <line x1="18" y1="20" x2="18" y2="10"></line>
+                <line x1="12" y1="20" x2="12" y2="4"></line>
+                <line x1="6" y1="20" x2="6" y2="14"></line>
+              </svg>
+              <span>Progres Pengerjaan</span>
+            </div>
+          </div>
+          <div class="progress-track">
+            <div class="progress-fill" id="progressFill"></div>
+          </div>
+          <div class="stats-summary">
+            <span id="answeredLabel">0 / 50 Terjawab</span>
+            <span id="percentLabel">0%</span>
+          </div>
+        </div>
+
+        <div class="stats-box">
+          <div class="stats-title">
+            <div class="stats-title-left">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="3" width="7" height="7"></rect>
+                <rect x="14" y="3" width="7" height="7"></rect>
+                <rect x="14" y="14" width="7" height="7"></rect>
+                <rect x="3" y="14" width="7" height="7"></rect>
+              </svg>
+              <span>Navigasi Nomor Soal</span>
+            </div>
+            <button type="button" class="neu-btn danger drawer-close-mobile" id="btnCloseNavDrawer">
+              <span>Tutup</span>
+            </button>
+          </div>
+          <div class="nav-grid" id="navGrid"></div>
+          <div style="margin-top: 16px; display: flex; gap: 10px;">
+            <button type="button" class="neu-btn success" id="btnDrawerSeeScore" style="flex: 1;">
+              <span>Lihat Nilai</span>
+            </button>
+            <button type="button" class="neu-btn danger" id="btnDrawerReset" style="flex: 1;">
+              <span>Acak Ulang</span>
+            </button>
+          </div>
+        </div>
+      </aside>
+    </main>
+  </div>
+
+  <script>
+    (function () {
+      "use strict";
+
+      /* =========================================================
+         ANTI-COPY, ANTI-INSPECT & ANTI-DOWNLOAD PROTECTION
+         ========================================================= */
+      document.addEventListener("contextmenu", function (e) {
+        e.preventDefault();
+      });
+
+      ["copy", "cut", "paste", "dragstart", "selectstart"].forEach(function (evt) {
+        document.addEventListener(evt, function (e) {
+          e.preventDefault();
+        });
+      });
+
+      document.addEventListener("keydown", function (e) {
+        const key = (e.key || "").toUpperCase();
+        const ctrlOrMeta = e.ctrlKey || e.metaKey;
+
+        if (
+          e.key === "F12" ||
+          (ctrlOrMeta && e.shiftKey && (key === "I" || key === "J" || key === "C" || key === "K")) ||
+          (ctrlOrMeta && (key === "U" || key === "S" || key === "P" || key === "C" || key === "A" || key === "X"))
+        ) {
+          e.preventDefault();
+          e.stopPropagation();
+          return false;
+        }
+      }, true);
+
+      const shieldEl = document.getElementById("securityShield");
+      function detectDevTools() {
+        const isDesktop = window.innerWidth > 900 && !("ontouchstart" in window);
+        if (!isDesktop) return;
+        const widthDiff = window.outerWidth - window.innerWidth > 170;
+        const heightDiff = window.outerHeight - window.innerHeight > 170;
+        if (widthDiff || heightDiff) {
+          shieldEl.classList.add("active");
+        } else {
+          shieldEl.classList.remove("active");
+        }
+      }
+      window.addEventListener("resize", detectDevTools);
+      setInterval(detectDevTools, 1200);
+
+      /* =========================================================
+         BANK SOAL SOSIOLOGI (50 SOAL: 20 KISI-KISI PDF + 30 ANALISIS MATERI)
+         ========================================================= */
+      const encodeKey = (idx) => (idx + 7) * 3;
+      const decodeKey = (code) => Math.round(code / 3) - 7;
+
+      const rawQuestions = [
+        // --- 1-10 PERTAMA (PDF Bagian A) ---
+        {
+          topic: "Konsep Dasar Globalisasi",
+          q: "Globalisasi memiliki pengaruh besar pada evolusi budaya serta menghasilkan perubahan yang signifikan. Hal ini dipengaruhi oleh perkembangan ilmu pengetahuan dan teknologi yang mendorong terjadinya ....",
+          options: [
+            "dunia tanpa batas",
+            "pemerataan kemajuan IPTEK",
+            "industrialisasi",
+            "modernisasi",
+            "percepatan peradaban manusia"
+          ],
+          k: encodeKey(0),
+          formula: "Konsep Dunia Tanpa Batas (Borderless World)",
+          steps: "Kemajuan ilmu pengetahuan dan teknologi dalam fenomena globalisasi membuat dunia menjadi lebih terbuka, saling bergantung, dan melahirkan konsep <strong>\"Dunia Tanpa Batas\"</strong> karena tidak lagi terhalang jarak geografis."
+        },
+        {
+          topic: "Definisi Globalisasi Para Ahli",
+          q: "Globalisasi sebagai proses transplanet atau serangkaian proses peningkatan likuiditas dan arus multiarah yang berkembang dari orang, objek, tempat, dan informasi serta struktur. Pernyataan tersebut merupakan definisi globalisasi menurut ....",
+          options: [
+            "Mauro Guillen",
+            "Tischler",
+            "George Ritzer",
+            "Ritzer dan Goodman",
+            "Douglas Kellner"
+          ],
+          k: encodeKey(2),
+          formula: "Definisi Globalisasi — George Ritzer (2010)",
+          steps: "George Ritzer (2010) mendefinisikan globalisasi sebagai proses transplanet (<i>transplanetary process</i>) atau peningkatan likuiditas dan arus multiarah dari orang, objek, tempat, informasi, serta struktur."
+        },
+        {
+          topic: "Transformasi Global",
+          q: "Globalisasi memberikan pengaruh yang sangat besar terhadap perkembangan ekonomi dunia. Hal ini menimbulkan kondisi beberapa negara tidak seimbang dan saling bergantung satu sama lain. Berikut ini adalah alasan negara berkembang cenderung bergantung dengan negara maju, <strong>kecuali</strong> ....",
+          options: [
+            "adanya ketergantungan dalam bidang IPTEK, tenaga ahli serta modal/investasi",
+            "negara berkembang memiliki permintaan tenaga kerja yang tinggi",
+            "negara berkembang sebagai penyedia jasa tenaga kerja murah",
+            "komoditas negara berkembang umumnya berupa bahan mentah sebagai bahan produksi",
+            "negara berkembang terbuka dengan investasi asing"
+          ],
+          k: encodeKey(1),
+          formula: "Ketergantungan Negara Berkembang terhadap Negara Maju",
+          steps: "Negara berkembang cenderung bergantung pada negara maju dalam hal IPTEK, tenaga ahli, modal/investasi, serta berperan sebagai penyedia bahan mentah dan tenaga kerja murah—bukan karena permintaan tenaga kerja tinggi di dalam negeri."
+        },
+        {
+          topic: "Konsep Dasar Globalisasi",
+          q: "Adanya globalisasi tidak bisa dicegah maupun dihindari oleh setiap individu maupun negara. Hal ini tentunya membuat manusia harus lebih selektif dalam mempertimbangkan sesuatu hal dalam kehidupannya secara bijak karena ....",
+          options: [
+            "kehidupan masyarakat semakin terhubung",
+            "ada batasan yang jelas",
+            "tidak saling membutuhkan satu sama lain",
+            "ketergantungan pada IPTEK",
+            "tidak adanya pengaruh satu sama lain"
+          ],
+          k: encodeKey(0),
+          formula: "Keterhubungan Masyarakat Global",
+          steps: "Globalisasi menghapus batas wilayah sehingga kehidupan masyarakat dunia semakin terhubung (interkoneksi tinggi). Arus informasi dan budaya masuk tanpa sekat sehingga setiap individu harus selektif menyaringnya."
+        },
+        {
+          topic: "Faktor Penyebab Globalisasi",
+          q: "Seiring berkembangnya zaman, arus globalisasi akan semakin berkembang secara pesat. Berikut ini <strong>bukan</strong> faktor yang menyebabkan terjadinya globalisasi di suatu negara adalah ....",
+          options: [
+            "pesatnya kemajuan teknologi informasi dan komunikasi",
+            "berkembangnya ideologi kapitalisme",
+            "perubahan sosial budaya",
+            "semakin tingginya biaya transportasi",
+            "penguasaan sistem politik ekonomi neoliberalisme di dunia"
+          ],
+          k: encodeKey(3),
+          formula: "Faktor Pendorong Globalisasi — Biaya Transportasi",
+          steps: "Salah satu faktor pendorong globalisasi adalah <strong>semakin rendahnya biaya transportasi</strong> yang mempermudah perpindahan barang dan manusia lintas negara, bukan semakin tingginya biaya transportasi."
+        },
+        {
+          topic: "Dampak Globalisasi",
+          q: "Globalisasi memiliki dampak positif maupun negatif terhadap kondisi kehidupan masyarakat. Berikut ini adalah dampak globalisasi pada bidang sosial budaya, <strong>kecuali</strong> ....",
+          options: [
+            "memiliki pemikiran terbuka dan selektif",
+            "peningkatan kesadaran multikultural",
+            "pergeseran pola kebiasaan masyarakat akibat pengaruh gadget",
+            "pengenalan teknologi baru",
+            "pergeseran mata pencaharian penduduk"
+          ],
+          k: encodeKey(4),
+          formula: "Klasifikasi Dampak Globalisasi per Sektor",
+          steps: "Pergeseran mata pencaharian penduduk termasuk dampak globalisasi di bidang <strong>ekonomi</strong> (dan lingkungan ketika warga lokal tergusur oleh industri), sedangkan opsi lainnya berkaitan langsung dengan perubahan pola pikir, budaya, dan kebiasaan sosial."
+        },
+        {
+          topic: "Dampak Globalisasi Pendidikan",
+          q: "Perkembangan dunia pendidikan di Indonesia tidak dapat dilepaskan dari pengaruh perkembangan globalisasi, di mana ilmu pengetahuan dan teknologi berkembang pesat. Untuk menghadapi pasar global dalam meningkatkan mutu pendidikan dapat dilakukan dengan kebijakan ....",
+          options: [
+            "interaktif multimedia",
+            "perubahan corak pendidikan",
+            "global akademik",
+            "manajemen pendidikan",
+            "pendidikan nasional"
+          ],
+          k: encodeKey(1),
+          formula: "Kebijakan Mutu Pendidikan Era Pasar Global",
+          steps: "Untuk menghadapi persaingan pasar global, peningkatan mutu pendidikan dilakukan melalui <strong>perubahan corak pendidikan</strong> agar selaras dengan perkembangan IPTEK dan tuntutan kompetensi global."
+        },
+        {
+          topic: "Masyarakat Digital",
+          q: "Media digital atau media online mampu mendorong masyarakat yang tidak saling mengenal untuk dapat saling menyapa dan mengakrabkan diri di dunia maya. Hal ini memicu adanya ....",
+          options: [
+            "modernisasi",
+            "globalisasi",
+            "industrialisasi",
+            "masyarakat digital",
+            "digitalisasi"
+          ],
+          k: encodeKey(3),
+          formula: "Terbentuknya Masyarakat Digital",
+          steps: "Kelompok manusia yang aktif berinteraksi, berkomunikasi, dan menjalin relasi sosial di ruang media online/digital disebut sebagai <strong>masyarakat digital</strong> (sedangkan digitalisasi adalah proses transformasi teknologinya)."
+        },
+        {
+          topic: "Tokoh Masyarakat Digital",
+          q: "Masyarakat digital merupakan masyarakat yang struktur sosialnya terdiri dari jaringan dengan mikro-elektronik berbasis informasi digital dan teknologi komunikasi. Pengertian di atas merupakan gagasan dari ....",
+          options: [
+            "Castells",
+            "Dufva",
+            "Tischler Castells",
+            "Rusli Hartono",
+            "Rusdi Hartanto"
+          ],
+          k: encodeKey(0),
+          formula: "Manuel Castells — The Network Society (2000)",
+          steps: "Manuel Castells dalam bukunya <i>The Network Society</i> (2000) mendefinisikan masyarakat digital sebagai masyarakat yang struktur sosialnya terdiri dari jaringan dengan mikro-elektronik berbasis informasi digital dan teknologi komunikasi."
+        },
+        {
+          topic: "Era Digitalisasi",
+          q: "Kehidupan masyarakat di era digital telah mengalami perubahan yang signifikan sehingga membawa dampak besar pada ....",
+          options: [
+            "struktur sosial dan pola interaksi antarindividu",
+            "inovasi digital",
+            "struktur masyarakat",
+            "pola pikir antarindividu",
+            "gaya hidup masyarakat"
+          ],
+          k: encodeKey(0),
+          formula: "Dampak Utama Era Digitalisasi bagi Masyarakat",
+          steps: "Era digitalisasi mengubah komunikasi tatap muka menjadi interaksi berbasis jaringan daring sehingga membawa dampak fundamental pada <strong>struktur sosial dan pola interaksi antarindividu</strong>."
+        },
+
+        // --- 1-10 KEDUA (PDF Bagian B) ---
+        {
+          topic: "Konsep Dasar Globalisasi",
+          q: "Dalam proses perubahan sosial mencakup aspek modernisasi dan globalisasi yang dipengaruhi oleh perkembangan ilmu pengetahuan dan teknologi. Hal ini menggambarkan peningkatan hubungan sosial antarindividu, kelompok maupun masyarakat yang semakin intensif meski saling berjauhan. Pernyataan ini merujuk pada ....",
+          options: [
+            "pengertian globalisasi",
+            "prinsip globalisasi",
+            "konsep globalisasi",
+            "dampak globalisasi",
+            "tujuan globalisasi"
+          ],
+          k: encodeKey(2),
+          formula: "Konsep Globalisasi — Pemadatan Ruang dan Waktu",
+          steps: "Peningkatan intensitas hubungan sosial antarindividu maupun kelompok lintas jarak geografis merupakan inti dari <strong>konsep globalisasi</strong>."
+        },
+        {
+          topic: "Faktor Penyebab Globalisasi",
+          q: "Globalisasi dapat memudahkan pengguna dalam menjalankan kehidupan sehari-hari dan memungkinkan terjadinya transfer modal yang berlangsung dalam skala internasional atau global dengan transmisi atau aliran data. Berikut merupakan salah satu faktor yang menyebabkan globalisasi semakin intensif, yaitu ....",
+          options: [
+            "rendahnya biaya transportasi",
+            "berkembangnya ideologi kapitalisme negara barat",
+            "ketergantungan antarnegara",
+            "pesatnya kemajuan ilmu pengetahuan dan teknologi",
+            "pesatnya kemajuan teknologi informasi dan komunikasi"
+          ],
+          k: encodeKey(4),
+          formula: "Faktor TIK dalam Transfer Modal & Aliran Data",
+          steps: "Kata kunci pada soal adalah <i>transfer modal dalam skala global dengan transmisi atau aliran data</i>, yang merupakan dampak langsung dari <strong>pesatnya kemajuan teknologi informasi dan komunikasi (TIK)</strong>."
+        },
+        {
+          topic: "Perubahan Sosial Budaya",
+          q: "Perkembangan sosial budaya menjadikan masyarakat dunia semakin terbuka dan toleran terhadap perbedaan antarbudaya. Hal ini tentu berpengaruh terhadap perkembangan sosial budaya, salah satunya merujuk pada proses pertemuan budaya dalam satu ruang kultural yang menghasilkan strategi untuk melakukan percampuran budaya atau yang disebut dengan ....",
+          options: [
+            "homogenisasi budaya",
+            "heterogenisasi budaya",
+            "akulturasi budaya",
+            "hibridisasi budaya",
+            "asimilasi budaya"
+          ],
+          k: encodeKey(3),
+          formula: "Hibridisasi Budaya (Percampuran Budaya Global & Lokal)",
+          steps: "Pertemuan budaya global dan lokal dalam satu ruang kultural yang menghasilkan percampuran budaya baru disebut <strong>hibridisasi budaya</strong> (sedangkan penyeragaman budaya disebut homogenisasi)."
+        },
+        {
+          topic: "Faktor Penyebab Globalisasi",
+          q: "Dengan adanya globalisasi membuat negara di dunia saling terkait satu sama lain dan tidak memiliki batasan. Hal ini menyebabkan perlunya kerja sama antarnegara karena tantangan yang semakin kompleks agar negara memiliki kemudahan akses untuk bekerja sama di berbagai bidang. Adanya ketergantungan antarnegara ini terjadi karena keterbatasan khususnya ....",
+          options: [
+            "teknologi",
+            "budaya",
+            "ekonomi",
+            "sumber daya alam",
+            "sosial budaya"
+          ],
+          k: encodeKey(3),
+          formula: "Ketergantungan Antarnegara — Perbedaan Sumber Daya Alam",
+          steps: "Setiap negara memiliki perbedaan kepemilikan <strong>sumber daya alam</strong> dan teknologi, sehingga mendorong kerja sama dan perdagangan internasional untuk saling memenuhi kebutuhan."
+        },
+        {
+          topic: "Dampak Globalisasi Ekonomi",
+          q: "Dampak dari adanya globalisasi semakin mempermudah dan mempercepat pertukaran barang, jasa, dan mobilitas manusia yang mendorong laju perdagangan internasional. Hal ini meningkatkan pembangunan infrastruktur dan kawasan industri, juga menciptakan model padat karya dengan tingginya penyerapan tenaga kerja. Konteks ekonomi globalisasi berkaitan erat dengan ....",
+          options: [
+            "ekspor dan impor perusahaan",
+            "faktor investasi asing dan industrialisasi perusahaan",
+            "prinsip efisiensi tinggi",
+            "perdagangan bebas",
+            "perluasan pangsa pasar"
+          ],
+          k: encodeKey(1),
+          formula: "Sektor Ekonomi — Investasi Asing & Industrialisasi",
+          steps: "Pembangunan kawasan industri, infrastruktur, dan penyerapan tenaga kerja padat karya dalam konteks globalisasi ekonomi berkaitan erat dengan masuknya <strong>investasi asing dan industrialisasi perusahaan</strong>."
+        },
+        {
+          topic: "Dampak Globalisasi Politik",
+          q: "Dalam membangun kerja sama internasional, sistem politik memegang peranan penting untuk menaungi kepentingan setiap negara. Organisasi internasional atau lembaga dunia sering menjadi wadah untuk menangani isu-isu tertentu yang mengarah pada kerja sama atau konflik. Seperti pada penyelesaian perang atau konflik dapat melibatkan komunikasi dan diplomasi dalam kerangka hubungan internasional yang baik atau melalui peran organisasi internasional, yaitu ....",
+          options: [
+            "United Nations Organization (PBB)",
+            "World Health Organization (WHO)",
+            "United Nations Educational Scientific and Cultural Organization (UNESCO)",
+            "North Atlantic Treaty Organization (NATO)",
+            "International Nongovernmental Organization (INGOs atau NGOs)"
+          ],
+          k: encodeKey(0),
+          formula: "Sektor Politik — Peran PBB dalam Diplomasi & Perdamaian",
+          steps: "Untuk mencegah perang dan menyelesaikan konflik kepentingan antarnegara secara diplomatik, dunia mengandalkan peran lembaga internasional seperti <strong>Perserikatan Bangsa-Bangsa (United Nations Organization / PBB)</strong>."
+        },
+        {
+          topic: "Dampak Globalisasi Pendidikan",
+          q: "Perkembangan dunia pendidikan di Indonesia tidak dapat dilepaskan dari pengaruh perkembangan globalisasi, di mana ilmu pengetahuan dan teknologi berkembang pesat. Hal ini memunculkan era pasar bebas yang merupakan tantangan bagi dunia pendidikan Indonesia karena ....",
+          options: [
+            "manajemen pendidikan akan lebih produktif dan efisien",
+            "pendidikan akan memberikan akses yang luas bagi masyarakat",
+            "peluang lembaga pendidikan dan tenaga pendidik dari mancanegara masuk",
+            "ketidaksiapan bangsa dalam mencetak SDM yang berkualitas dan bermoral",
+            "pola pengajaran pada dunia pendidikan akan berubah mengikuti kemajuan teknologi"
+          ],
+          k: encodeKey(2),
+          formula: "Sektor Pendidikan — Tantangan Pasar Bebas Pendidikan",
+          steps: "Era pasar bebas di sektor pendidikan membuka <strong>peluang masuknya lembaga pendidikan serta tenaga pendidik asing dari mancanegara</strong> ke Indonesia, sehingga menuntut daya saing tinggi dari institusi lokal."
+        },
+        {
+          topic: "Masyarakat Digital",
+          q: "Masyarakat digital merupakan suatu kelompok yang terbentuk dari adaptasi dan integrasi antara teknologi informasi dan komunikasi, pengetahuan komputer, dan ilmu humaniora di berbagai lingkungan. Masyarakat digital aktif menggunakan teknologi digital dalam kehidupan sehari-hari. Masyarakat ini memiliki sifat ....",
+          options: [
+            "dinamis ke arah modern",
+            "konstan pada perkembangan",
+            "mengikuti perkembangan",
+            "signifikan seiring perkembangan teknologi",
+            "anti globalisasi"
+          ],
+          k: encodeKey(0),
+          formula: "Karakteristik Masyarakat Digital",
+          steps: "Berdasarkan kesimpulan materi era digitalisasi, masyarakat digital adalah kelompok yang bersifat <strong>dinamis ke arah modern</strong> seiring integrasi TIK, komputer, dan ilmu humaniora dalam berbagai aspek kehidupan."
+        },
+        {
+          topic: "Respon Anti Globalisasi",
+          q: "Kelompok anti globalisasi khawatir bahwa budaya lokal dan tradisi akan terkikis oleh dominasi budaya global yang sering dibawa oleh media, teknologi, dan produk internasional. Mereka mendukung pelestarian kearifan lokal dan identitas budaya. Kelompok tersebut didasari pada alasan kekhawatiran akan ....",
+          options: [
+            "kesenjangan ekonomi",
+            "hilangnya kedaulatan negara",
+            "hilangnya sosial budaya masyarakat",
+            "hilangnya budaya lokal",
+            "hilangnya identitas budaya"
+          ],
+          k: encodeKey(4),
+          formula: "Alasan Anti Globalisasi — Kehilangan Identitas Budaya",
+          steps: "Sesuai rincian poin alasan kelompok anti globalisasi/skeptis, dominasi budaya global lewat media dan produk internasional memicu kekhawatiran akan <strong>hilangnya identitas budaya</strong>."
+        },
+        {
+          topic: "Peluang Era Digital",
+          q: "Kehidupan masyarakat dalam era digital dicirikan oleh modernisasi yang sangat efisien berkat penerapan sistem otomatisasi. Teknologi digital membantu masyarakat menyelesaikan pekerjaan dengan efisien dan produktif yang merupakan aspek penting dari peluang masyarakat dalam era digital. Hal ini merupakan salah satu peluang masyarakat di era digital, yaitu ....",
+          options: [
+            "meningkatkan akses informasi dan pengetahuan",
+            "meningkatkan efisiensi dan produktivitas",
+            "mempercepat hubungan antarmanusia",
+            "meningkatkan kesadaran teknologi",
+            "meningkatkan skill pekerjaan"
+          ],
+          k: encodeKey(1),
+          formula: "Peluang Era Digital — Efisiensi dan Produktivitas",
+          steps: "Penerapan otomatisasi proses, kerja jarak jauh, dan perangkat digital membantu pekerjaan selesai lebih cepat sehingga <strong>meningkatkan efisiensi dan produktivitas</strong>."
+        },
+
+        // --- 21-50 SOAL ANALISIS MENDALAM DARI RANGKUMAN MATERI ---
+        {
+          topic: "Definisi Globalisasi Para Ahli",
+          q: "Globalisasi berkaitan erat dengan seperangkat relasi sosial, aliran komoditas, kapital, teknologi, ide-ide, bentuk-bentuk kultural, dan penduduk yang melewati batas-batas nasional melalui jaringan masyarakat global. Definisi tersebut dikemukakan oleh ....",
+          options: [
+            "George Ritzer",
+            "Mauro Guillen",
+            "Douglas Kellner",
+            "Manuel Castells",
+            "Rusli Hartono"
+          ],
+          k: encodeKey(2),
+          formula: "Definisi Globalisasi — Douglas Kellner dalam Ritzer & Goodman (2008)",
+          steps: "Douglas Kellner mengemukakan bahwa globalisasi berhubungan erat dengan seperangkat relasi sosial, aliran komoditas, kapital, teknologi, ide-ide, bentuk kultural, dan penduduk yang melintasi batas nasional melalui jaringan masyarakat global."
+        },
+        {
+          topic: "Definisi Globalisasi Para Ahli",
+          q: "Menurut Mauro Guillen dalam Tischler (2011), pertukaran arus barang, jasa, uang, orang, informasi, dan budaya ke seluruh dunia pada akhirnya akan mengarah pada kondisi ....",
+          options: [
+            "hilangnya kedaulatan seluruh negara berkembang",
+            "penyeragaman sistem pemerintahan dunia secara mutlak",
+            "ketergantungan yang lebih besar dan kesadaran bersama masyarakat dunia",
+            "dominasi penuh perusahaan multinasional atas sumber daya alam",
+            "penghapusan batas-batas hukum dan pajak antarnegara"
+          ],
+          k: encodeKey(2),
+          formula: "Definisi Globalisasi — Mauro Guillen dalam Tischler (2011)",
+          steps: "Mauro Guillen menyatakan bahwa arus globalisasi mengarah pada <strong>ketergantungan yang lebih besar dan kesadaran bersama masyarakat di seluruh dunia</strong>."
+        },
+        {
+          topic: "Faktor Penyebab Globalisasi",
+          q: "Sejak era 1980-an, berkembang sistem politik ekonomi dunia yang mengutamakan perdagangan bebas, swastanisasi (privatisasi BUMN), serta perluasan pasar yang mengurangi campur tangan pemerintah dalam layanan sosial masyarakat. Faktor pendorong globalisasi tersebut adalah ....",
+          options: [
+            "ideologi sosialisme",
+            "ideologi kapitalisme klasik",
+            "sistem politik ekonomi neoliberalisme",
+            "kebijakan proteksionisme ekonomi",
+            "konsep masyarakat jaringan"
+          ],
+          k: encodeKey(2),
+          formula: "Sistem Politik Ekonomi Neoliberalisme",
+          steps: "Penguasaan sistem politik ekonomi <strong>neoliberalisme</strong> sejak era 1980-an mendorong perdagangan bebas, privatisasi BUMN, perluasan pasar global, dan berkurangnya intervensi negara."
+        },
+        {
+          topic: "Perubahan Sosial Budaya",
+          q: "Dalam dinamika perubahan sosial budaya akibat globalisasi, keterbukaan masyarakat terhadap masuknya budaya luar melalui media massa dan pariwisata dapat memicu penyeragaman budaya dunia yang menghilangkan ciri khas lokal. Proses ini dikenal dengan istilah ....",
+          options: [
+            "hibridisasi budaya",
+            "homogenisasi budaya",
+            "akulturasi budaya",
+            "gegar budaya (<i>culture shock</i>)",
+            "ketimpangan budaya (<i>culture lag</i>)"
+          ],
+          k: encodeKey(1),
+          formula: "Homogenisasi vs Hibridisasi Budaya",
+          steps: "Penyeragaman budaya yang cenderung menghapus keragaman ciri khas lokal disebut <strong>homogenisasi budaya</strong>, sedangkan percampuran dua unsur budaya menjadi bentuk baru disebut hibridisasi budaya."
+        },
+        {
+          topic: "Dampak Globalisasi Lingkungan",
+          q: "Dalam kajian dampak globalisasi pada sektor lingkungan, Jamaludin (2016) menekankan bahwa meskipun pembangunan umumnya diarahkan untuk meningkatkan kesejahteraan masyarakat, hal penting yang wajib dipertimbangkan adalah ....",
+          options: [
+            "efisiensi modal investasi asing",
+            "kecepatan alih teknologi industri",
+            "aspek keberlanjutan lingkungan dan sumber daya alam",
+            "perluasan pangsa pasar ekspor nasional",
+            "penyerapan tenaga kerja lokal secara maksimal"
+          ],
+          k: encodeKey(2),
+          formula: "Pendapat Jamaludin (2016) — Pembangunan Berkelanjutan",
+          steps: "Jamaludin (2016) menyatakan bahwa meskipun pembangunan ditujukan meningkatkan kesejahteraan masyarakat, <strong>aspek keberlanjutannya</strong> wajib dipertimbangkan terkait eksplorasi SDA akibat tingginya konsumsi."
+        },
+        {
+          topic: "Dampak Globalisasi Ekonomi",
+          q: "Masuknya barang-barang impor berharga murah melalui platform perdagangan bebas dan e-commerce sering kali membuat produk UMKM dalam negeri kalah bersaing dan mendorong masyarakat membeli barang di luar kebutuhan pokoknya. Fenomena ini merupakan tantangan globalisasi pada sektor ....",
+          options: [
+            "sosial budaya",
+            "politik",
+            "pendidikan",
+            "ekonomi",
+            "lingkungan"
+          ],
+          k: encodeKey(3),
+          formula: "Tantangan Sektor Ekonomi — Daya Saing Lokal & Konsumerisme",
+          steps: "Persaingan barang impor murah, lemahnya daya saing produk lokal, serta meningkatnya perilaku konsumtif merupakan tantangan utama globalisasi di <strong>sektor ekonomi</strong>."
+        },
+        {
+          topic: "Dampak Sosial Budaya",
+          q: "Di sebuah wilayah, teknologi internet berkecepatan tinggi dan perangkat pintar sudah masuk secara masif, tetapi sebagian masyarakatnya masih menggunakan teknologi tersebut untuk menyebarkan hoaks dan ujaran kebencian karena rendahnya etika bermedia. Kondisi ketidaksiapan unsur budaya non-material dalam mengimbangi kemajuan teknologi material ini disebut ....",
+          options: [
+            "<i>culture shock</i> (gegar budaya)",
+            "<i>culture lag</i> (ketimpangan budaya)",
+            "etnosentrisme",
+            "homogenisasi budaya",
+            "asimilasi budaya"
+          ],
+          k: encodeKey(1),
+          formula: "Ketimpangan Budaya (Culture Lag)",
+          steps: "<strong><i>Culture lag</i> (ketimpangan budaya)</strong> terjadi ketika perkembangan teknologi (budaya material) melaju jauh lebih cepat daripada kesiapan nilai, norma, dan etika masyarakat (budaya non-material) dalam menggunakannya."
+        },
+        {
+          topic: "Dampak Sosial Budaya",
+          q: "Perhatikan pernyataan berikut!<br>(1) Mempermudah pertukaran informasi dan promosi budaya lokal ke kancah internasional.<br>(2) Meningkatkan efisiensi industri dan membuka peluang investasi asing.<br>(3) Mendorong eksploitasi sumber daya alam yang memicu efek rumah kaca.<br>(4) Memperkuat kerja sama diplomatik untuk menjaga stabilitas kawasan.<br>(5) Munculnya gejala <i>culture shock</i> akibat masuknya nilai-nilai asing secara mendadak.<br><br>Dampak globalisasi yang termasuk ke dalam sektor sosial budaya ditunjukkan oleh nomor ....",
+          options: [
+            "(1) dan (2)",
+            "(1) dan (5)",
+            "(2) dan (3)",
+            "(3) dan (4)",
+            "(4) dan (5)"
+          ],
+          k: encodeKey(1),
+          formula: "Identifikasi Dampak Sektor Sosial Budaya",
+          steps: "Promosi budaya lokal ke dunia internasional (1) adalah peluang sektor sosial budaya, dan munculnya <i>culture shock</i> (5) adalah tantangannya. Nomor (2) sektor ekonomi, (3) lingkungan, dan (4) politik."
+        },
+        {
+          topic: "Dampak Globalisasi Lingkungan",
+          q: "Pertumbuhan populasi dunia dan tingginya tingkat konsumsi masyarakat global mendorong peningkatan eksplorasi energi dan sumber daya alam secara besar-besaran. Dampak negatif langsung dari kondisi tersebut terhadap masyarakat sekitar lokasi industri adalah ....",
+          options: [
+            "meningkatnya ketergantungan pada produk impor",
+            "tergusurnya mata pencarian warga lokal dan risiko bencana alam",
+            "melemahnya nilai tukar mata uang dalam negeri",
+            "terjadinya konflik ideologi antarnegara tetangga",
+            "meningkatnya angka putus sekolah di pedesaan"
+          ],
+          k: encodeKey(1),
+          formula: "Faktor Pemicu Sektor Lingkungan",
+          steps: "Eksploitasi sumber daya alam berlebihan akibat tingginya konsumsi memicu kerusakan lingkungan, efek rumah kaca, bencana alam, serta <strong>tergusurnya mata pencarian warga lokal</strong>."
+        },
+        {
+          topic: "Dampak Globalisasi Politik",
+          q: "Perbedaan kepentingan wilayah, sumber daya ekonomi, dan ideologi antarnegara di era globalisasi berisiko memicu ketegangan diplomatik hingga konflik terbuka. Upaya utama yang dilakukan untuk mencegah krisis tersebut adalah ....",
+          options: [
+            "memutus seluruh hubungan perdagangan internasional",
+            "menerapkan sistem ekonomi tertutup di setiap negara",
+            "membangun diplomasi dan mengoptimalkan peran lembaga internasional",
+            "membatasi arus informasi dan teknologi dari luar negeri",
+            "menyerahkan pengelolaan wilayah perbatasan kepada perusahaan swasta"
+          ],
+          k: encodeKey(2),
+          formula: "Penanganan Tantangan Sektor Politik",
+          steps: "Untuk mencegah konflik kepentingan antarnegara berubah menjadi peperangan, diperlukan <strong>diplomasi dan optimalisasi lembaga internasional</strong> (seperti PBB) guna menjaga stabilitas politik."
+        },
+        {
+          topic: "Dampak Globalisasi Pendidikan",
+          q: "Selain membuka peluang pembelajaran interaktif berbasis multimedia, pesatnya kemajuan IPTEK dan era pasar bebas pendidikan juga membawa tantangan bagi peserta didik di Indonesia, yaitu ....",
+          options: [
+            "berkurangnya jumlah tenaga pendidik lokal secara drastis",
+            "komersialisasi pendidikan dan paparan konten negatif dunia maya",
+            "hilangnya kurikulum nasional dari seluruh jenjang sekolah",
+            "menurunnya minat siswa terhadap penggunaan perangkat digital",
+            "terbatasnya akses sumber belajar dari luar negeri"
+          ],
+          k: encodeKey(1),
+          formula: "Tantangan Sektor Pendidikan Era Digital",
+          steps: "Masuknya lembaga pendidikan asing dan bebasnya akses internet menimbulkan tantangan berupa <strong>komersialisasi pendidikan serta risiko paparan konten negatif dunia maya pada siswa</strong>."
+        },
+        {
+          topic: "Tokoh Masyarakat Digital",
+          q: "Masyarakat yang menggunakan teknologi digital dalam berbagai aspek kehidupannya, seperti komunikasi, pendidikan, pekerjaan, hingga hiburan sehari-hari merupakan pengertian masyarakat digital menurut ....",
+          options: [
+            "Manuel Castells",
+            "Dufva",
+            "Rusli Hartono",
+            "Laudon dan Traver",
+            "Douglas Kellner"
+          ],
+          k: encodeKey(2),
+          formula: "Definisi Masyarakat Digital — Rusli Hartono (2017)",
+          steps: "Rusli Hartono (2017) mengartikan masyarakat digital sebagai masyarakat yang menggunakan teknologi digital dalam berbagai aspek kehidupannya, seperti komunikasi, pendidikan, pekerjaan, dan hiburan."
+        },
+        {
+          topic: "Tokoh Masyarakat Digital",
+          q: "Menurut Dufva (2019), eksistensi atau berbagai aktivitas masyarakat melalui perangkat elektronik dan internet merupakan representasi kehidupan digital. Oleh karena itu, individu maupun kelompok yang aktif berinteraksi di dalamnya disebut ....",
+          options: [
+            "masyarakat industri",
+            "masyarakat digital",
+            "masyarakat modern",
+            "masyarakat majemuk",
+            "masyarakat transisi"
+          ],
+          k: encodeKey(1),
+          formula: "Definisi Masyarakat Digital — Dufva (2019)",
+          steps: "Dufva (2019) menjelaskan bahwa aktivitas masyarakat melalui perangkat elektronik dan internet merepresentasikan kehidupan digital, sehingga masyarakat yang berinteraksi di dalamnya disebut <strong>masyarakat digital</strong>."
+        },
+        {
+          topic: "Ekonomi Digital",
+          q: "Proses transaksi ekonomi yang dilakukan melalui teknologi jaringan internet dan komputer dengan menghubungkan penyedia jasa dan konsumen untuk pertukaran barang, layanan, serta informasi secara elektronik disebut ....",
+          options: [
+            "<i>e-learning</i>",
+            "<i>e-government</i>",
+            "<i>e-commerce</i>",
+            "<i>big data</i>",
+            "<i>internet of things</i>"
+          ],
+          k: encodeKey(2),
+          formula: "Definisi E-Commerce — Laudon dan Traver (2009)",
+          steps: "Laudon dan Traver (2009) mendefinisikan <strong><i>e-commerce</i></strong> sebagai proses transaksi melalui jaringan internet dan komputer yang menghubungkan penyedia jasa dengan konsumen untuk pertukaran barang, layanan, dan informasi secara elektronik."
+        },
+        {
+          topic: "Pola Kehidupan Digital",
+          q: "Ciri utama yang membedakan masyarakat digital dengan masyarakat konvensional dalam pola kehidupannya adalah ....",
+          options: [
+            "seluruh aktivitas ekonomi bergantung pada pertemuan fisik di pasar tradisional",
+            "teknologi otomatis berbasis kode digital menggantikan pekerjaan manual manusia dengan cepat",
+            "interaksi sosial hanya dapat dilakukan dalam satu wilayah geografis yang sama",
+            "akses informasi terbatas pada media cetak dan penyiaran satu arah",
+            "hilangnya kebutuhan terhadap ilmu humaniora dalam kehidupan bermasyarakat"
+          ],
+          k: encodeKey(1),
+          formula: "Ciri Utama Transformasi Masyarakat Digital",
+          steps: "Dalam masyarakat digital, <strong>teknologi otomatis berbasis kode digital menggantikan pekerjaan manual manusia dengan cepat</strong> serta mengintegrasikan TIK ke berbagai lingkungan kehidupan."
+        },
+        {
+          topic: "Peluang Era Digital",
+          q: "Salah satu peluang besar masyarakat di era digital adalah meningkatnya efisiensi dan produktivitas kerja. Bentuk nyata dari peluang tersebut dalam dunia kerja modern adalah ....",
+          options: [
+            "tingginya ketergantungan pekerja pada pengawasan tatap muka",
+            "penerapan otomatisasi proses dan fleksibilitas kerja jarak jauh (<i>remote working</i>)",
+            "meningkatnya konsumsi konten hiburan di media sosial selama jam kerja",
+            "terbatasnya kolaborasi lintas negara karena perbedaan zona waktu",
+            "berkurangnya kebutuhan akan keterampilan digital bagi karyawan baru"
+          ],
+          k: encodeKey(1),
+          formula: "Aspek Efisiensi dan Produktivitas Digital",
+          steps: "Peningkatan efisiensi dan produktivitas ditopang oleh otomatisasi proses, kerja jarak jauh (<i>remote working</i>) yang fleksibel, <i>e-learning</i>, dan peningkatan keterampilan digital."
+        },
+        {
+          topic: "Peluang Era Digital",
+          q: "Peluang era digital dalam meningkatkan akses informasi dan pengetahuan didukung oleh beberapa aspek berikut, <strong>kecuali</strong> ....",
+          options: [
+            "internet berperan sebagai perpustakaan global",
+            "tersedianya pembelajaran daring dan kursus online",
+            "media sosial dimanfaatkan sebagai sumber informasi cepat",
+            "peningkatan literasi digital di kalangan masyarakat",
+            "pembatasan akses publikasi ilmiah lintas negara"
+          ],
+          k: encodeKey(4),
+          formula: "Peluang Akses Informasi dan Pengetahuan",
+          steps: "Era digital justru membuka akses informasi seluas-luasnya melalui internet sebagai perpustakaan global, kursus online, media sosial, dan literasi digital—bukan membatasi akses publikasi ilmiah."
+        },
+        {
+          topic: "Peluang Era Digital",
+          q: "Komunitas hobi, proyek kolaborasi lintas negara, dan pertukaran pemahaman lintas budaya dapat terjalin dengan mudah melalui platform jejaring sosial daring. Hal ini menunjukkan peluang masyarakat digital dalam aspek ....",
+          options: [
+            "meningkatkan akses informasi dan pengetahuan",
+            "meningkatkan efisiensi dan produktivitas",
+            "mempererat hubungan antarmanusia",
+            "mengurangi risiko kejahatan siber",
+            "mencegah ketergantungan teknologi"
+          ],
+          k: encodeKey(2),
+          formula: "Peluang Mempererat Hubungan Antarmanusia",
+          steps: "Platform jejaring sosial, kolaborasi proyek bersama, pertukaran lintas budaya, dan komunitas daring berperan menjaga kedekatan dan <strong>mempererat hubungan antarmanusia</strong> meski terpisah jarak."
+        },
+        {
+          topic: "Tantangan Era Digital",
+          q: "Maraknya kasus penipuan online, kebocoran data pribadi, dan peretasan akun perbankan di era digital disebabkan oleh beberapa faktor pemicu berikut, <strong>kecuali</strong> ....",
+          options: [
+            "tingginya ketergantungan masyarakat pada teknologi digital",
+            "rendahnya kesadaran pengguna terhadap keamanan digital",
+            "belum memadainya peraturan dan perlindungan hukum siber",
+            "aksi peretasan dan pencurian data oleh pihak tidak bertanggung jawab",
+            "tingginya tingkat literasi keamanan siber di seluruh lapisan masyarakat"
+          ],
+          k: encodeKey(4),
+          formula: "Tantangan Risiko Kejahatan Siber (Cybercrime)",
+          steps: "Risiko kejahatan siber dipicu oleh ketergantungan teknologi, peretasan, minimnya regulasi, dan <strong>kurangnya kesadaran keamanan digital</strong>—bukan tingginya literasi keamanan siber."
+        },
+        {
+          topic: "Tantangan Era Digital",
+          q: "Seorang pelajar sering begadang hingga dini hari demi menggulir lini masa media sosial dan bermain gim daring sehingga mengalami gangguan tidur, kelelahan di sekolah, dan kurangnya komunikasi dengan keluarga di rumah. Tantangan era digital yang dialami pelajar tersebut adalah ....",
+          options: [
+            "kejahatan siber",
+            "kecanduan teknologi",
+            "kesenjangan digital",
+            "komersialisasi pendidikan",
+            "<i>culture shock</i>"
+          ],
+          k: encodeKey(1),
+          formula: "Tantangan Kecanduan Teknologi",
+          steps: "Kemudahan akses konten digital yang berujung pada ketergantungan media sosial/gim dan gangguan tidur merupakan bentuk nyata dari tantangan <strong>kecanduan teknologi</strong>."
+        },
+        {
+          topic: "Tantangan Era Digital",
+          q: "Tekanan sosial untuk selalu tampil sempurna di media sosial, maraknya <i>cyber bullying</i>, serta isolasi sosial akibat lebih banyak berinteraksi di dunia maya dibandingkan dunia nyata berdampak langsung pada tantangan era digital berupa ....",
+          options: [
+            "menurunnya produktivitas industri kreatif",
+            "memburuknya kesehatan mental individu",
+            "meningkatnya kasus pencurian data perbankan",
+            "hilangnya identitas budaya nasional",
+            "melambatnya arus informasi global"
+          ],
+          k: encodeKey(1),
+          formula: "Tantangan Memburuknya Kesehatan Mental",
+          steps: "Tekanan sosial di media sosial, perundungan siber (<i>cyber bullying</i>), paparan konten negatif, dan isolasi sosial dari hubungan tatap muka dapat memicu kecemasan, depresi, dan <strong>memburuknya kesehatan mental</strong>."
+        },
+        {
+          topic: "Respon Pro Globalisasi",
+          q: "Dalam merespons arus globalisasi dan era digital, terdapat kelompok masyarakat yang menyambut baik keterbukaan global karena meyakini bahwa dampak negatif globalisasi sebenarnya dapat diatasi melalui ....",
+          options: [
+            "penutupan seluruh akses investasi asing dan internet",
+            "penerapan regulasi dan kebijakan pemerintah yang tepat",
+            "penghapusan seluruh perusahaan multinasional di dalam negeri",
+            "penolakan terhadap kerja sama organisasi internasional",
+            "pembatasan penggunaan teknologi digital hanya untuk kalangan elit"
+          ],
+          k: encodeKey(1),
+          formula: "Pandangan Kelompok Pro Globalisasi",
+          steps: "Kelompok pro globalisasi memandang bahwa manfaat globalisasi jauh lebih besar dan berbagai dampak negatifnya dapat dikendalikan melalui <strong>penerapan regulasi dan kebijakan yang tepat</strong>."
+        },
+        {
+          topic: "Respon Pro Globalisasi",
+          q: "Kelompok pro globalisasi berpandangan bahwa integrasi ekonomi global mampu menciptakan efisiensi ekonomi dan peningkatan produktivitas. Alasan utama yang mendasari pandangan tersebut adalah ....",
+          options: [
+            "setiap negara memproduksi seluruh kebutuhannya sendiri tanpa impor",
+            "spesialisasi dan alokasi sumber daya berbasis keunggulan komparatif membuat produksi lebih efektif",
+            "perusahaan multinasional bebas menentukan upah buruh tanpa aturan negara",
+            "penghapusan seluruh pajak pendapatan bagi investor asing",
+            "berkurangnya persaingan antarperusahaan di pasar internasional"
+          ],
+          k: encodeKey(1),
+          formula: "Efisiensi Ekonomi & Keunggulan Komparatif",
+          steps: "Dalam perspektif pro globalisasi, spesialisasi produksi dan alokasi sumber daya berdasarkan <strong>keunggulan komparatif</strong> membuat proses produksi barang dan jasa menjadi lebih efektif dan produktif."
+        },
+        {
+          topic: "Respon Pro Globalisasi",
+          q: "Menurut pandangan kelompok pro globalisasi, keterlibatan aktif negara-negara dalam perdagangan dan investasi global dapat meningkatkan standar hidup masyarakat karena ....",
+          options: [
+            "seluruh warga negara bekerja di perusahaan multinasional",
+            "masyarakat memperoleh akses terhadap barang dan layanan yang lebih murah dan beragam",
+            "pemerintah tidak perlu lagi menyediakan fasilitas publik",
+            "budaya lokal sepenuhnya digantikan oleh budaya global yang modern",
+            "nilai tukar mata uang seluruh negara menjadi seragam"
+          ],
+          k: encodeKey(1),
+          formula: "Peningkatan Standar Hidup Masyarakat",
+          steps: "Perdagangan bebas dan investasi asing mempermudah akses masyarakat terhadap <strong>barang serta layanan dengan harga lebih terjangkau dan kualitas beragam</strong> sehingga standar hidup meningkat."
+        },
+        {
+          topic: "Respon Pro Globalisasi",
+          q: "Perhatikan pernyataan berikut!<br>(1) Peningkatan peluang ekonomi dan pembukaan lapangan kerja baru.<br>(2) Kekhawatiran atas hilangnya kedaulatan negara akibat perjanjian dagang.<br>(3) Pengenalan inovasi dan percepatan transfer teknologi antarnegara.<br>(4) Kritik terhadap kebijakan lembaga internasional seperti IMF dan WTO.<br>(5) Peningkatan kerja sama internasional untuk menjaga perdamaian global.<br><br>Alasan yang mendasari sikap kelompok <strong>pro globalisasi</strong> ditunjukkan oleh nomor ....",
+          options: [
+            "(1), (2), dan (3)",
+            "(1), (3), dan (5)",
+            "(2), (3), dan (4)",
+            "(2), (4), dan (5)",
+            "(3), (4), dan (5)"
+          ],
+          k: encodeKey(1),
+          formula: "Identifikasi Alasan Pro Globalisasi vs Anti Globalisasi",
+          steps: "Peningkatan peluang ekonomi (1), transfer inovasi teknologi (3), dan kerja sama perdamaian internasional (5) merupakan alasan pendukung pro globalisasi, sedangkan (2) dan (4) adalah argumen kelompok skeptis/anti globalisasi."
+        },
+        {
+          topic: "Respon Anti Globalisasi",
+          q: "Kelompok anti globalisasi (skeptis) menilai bahwa dominasi perusahaan multinasional di negara berkembang justru berisiko memperlebar jurang antara negara kaya dan negara miskin. Alasan penolakan ini berkaitan dengan kekhawatiran terhadap ....",
+          options: [
+            "kesenjangan ekonomi",
+            "hilangnya identitas budaya",
+            "kerusakan lingkungan hidup",
+            "spekulasi finansial global",
+            "hilangnya kedaulatan politik"
+          ],
+          k: encodeKey(0),
+          formula: "Alasan Anti Globalisasi — Kesenjangan Ekonomi",
+          steps: "Eksploitasi sumber daya dan tenaga kerja murah oleh perusahaan multinasional berisiko memperlebar jurang antara negara maju (kaya) dan berkembang (miskin), yang memicu masalah <strong>kesenjangan ekonomi</strong>."
+        },
+        {
+          topic: "Respon Anti Globalisasi",
+          q: "Keberadaan perjanjian perdagangan bebas, organisasi ekonomi regional, dan aturan lembaga keuangan internasional sering dikritik oleh kelompok anti globalisasi karena dianggap membatasi kemandirian pemerintah dalam mengambil kebijakan nasional. Hal ini mencerminkan kekhawatiran akan ....",
+          options: [
+            "hilangnya identitas budaya",
+            "perubahan hak-hak buruh",
+            "hilangnya kedaulatan negara",
+            "meningkatnya kejahatan siber",
+            "terjadinya krisis finansial global"
+          ],
+          k: encodeKey(2),
+          formula: "Alasan Anti Globalisasi — Hilangnya Kedaulatan Negara",
+          steps: "Keterikatan pada institusi internasional dan perjanjian dagang dikhawatirkan membatasi otonomi pemerintah nasional dalam menentukan arah kebijakannya sendiri (<strong>hilangnya kedaulatan negara</strong>)."
+        },
+        {
+          topic: "Respon Anti Globalisasi",
+          q: "Perusahaan multinasional kerap memindahkan pabriknya ke negara berkembang demi mencari tenaga kerja berupah murah dengan pengawasan ketenagakerjaan yang lemah. Dalam perspektif kelompok skeptis globalisasi, fenomena ini merugikan masyarakat lokal pada aspek ....",
+          options: [
+            "akses pendidikan dan literasi digital",
+            "perubahan pekerjaan dan hak buruh",
+            "pertukaran informasi dan budaya",
+            "kemajuan inovasi teknologi industri",
+            "kerja sama diplomatik antarnegara"
+          ],
+          k: encodeKey(1),
+          formula: "Alasan Anti Globalisasi — Perubahan Pekerjaan & Hak Buruh",
+          steps: "Pencarian upah murah dan lemahnya perlindungan kerja oleh korporasi global merugikan kesejahteraan pekerja lokal pada aspek <strong>perubahan pekerjaan dan hak buruh</strong>."
+        },
+        {
+          topic: "Respon Anti Globalisasi",
+          q: "Ketergantungan perekonomian suatu negara pada arus modal dan pasar keuangan global membuat negara tersebut sangat rentan mengalami guncangan ekonomi ketika terjadi penarikan modal asing secara tiba-tiba. Kelompok anti globalisasi menyoroti risiko ini sebagai masalah ....",
+          options: [
+            "komersialisasi pendidikan",
+            "kesenjangan generasi",
+            "spekulasi finansial dan krisis ekonomi",
+            "penyeragaman budaya global",
+            "eksploitasi sumber daya alam"
+          ],
+          k: encodeKey(2),
+          formula: "Alasan Anti Globalisasi — Spekulasi Finansial & Krisis Ekonomi",
+          steps: "Keterbukaan pasar keuangan global membuat perekonomian nasional rentan terhadap <strong>spekulasi finansial dan gejolak krisis ekonomi</strong> lintas negara."
+        },
+        {
+          topic: "Respon Anti Globalisasi",
+          q: "Organisasi internasional seperti IMF, Bank Dunia, dan WTO sering menjadi sasaran protes kelompok anti globalisasi karena ....",
+          options: [
+            "melarang negara berkembang melakukan ekspor komoditas mentah",
+            "kebijakan dan praktiknya dinilai sering merugikan negara-negara yang lebih lemah",
+            "membatasi perkembangan teknologi informasi di negara maju",
+            "menolak memberikan bantuan pinjaman kepada negara berkembang",
+            "menghapus seluruh sistem perdagangan bebas di tingkat regional"
+          ],
+          k: encodeKey(1),
+          formula: "Kritik terhadap Organisasi Internasional (IMF, Bank Dunia, WTO)",
+          steps: "Kelompok anti globalisasi mengkritik lembaga seperti IMF, Bank Dunia, dan WTO karena syarat kebijakan dan praktik ekonominya dinilai sering merugikan posisi negara-negara berkembang yang lebih lemah."
+        }
+      ];
+
+      // Fisher-Yates Shuffle dasar
+      function shuffleArray(list) {
+        const arr = list.slice();
+        for (let i = arr.length - 1; i > 0; i--) {
+          const j = Math.floor(Math.random() * (i + 1));
+          const temp = arr[i];
+          arr[i] = arr[j];
+          arr[j] = temp;
+        }
+        return arr;
+      }
+
+      // Acak urutan soal sekaligus acak susunan pilihan jawaban PG (A-E)
+      function prepareQuizData(list) {
+        const shuffledQuestions = shuffleArray(list);
+        return shuffledQuestions.map(function (item) {
+          const origCorrectIdx = decodeKey(item.k);
+          const pairedOptions = item.options.map(function (optText, idx) {
+            return {
+              text: optText,
+              isCorrect: idx === origCorrectIdx
+            };
+          });
+          const shuffledOptions = shuffleArray(pairedOptions);
+          const newCorrectIdx = shuffledOptions.findIndex(function (opt) {
+            return opt.isCorrect;
+          });
+
+          return {
+            topic: item.topic,
+            q: item.q,
+            options: shuffledOptions.map(function (opt) { return opt.text; }),
+            k: encodeKey(newCorrectIdx),
+            formula: item.formula,
+            steps: item.steps
+          };
+        });
+      }
+
+      let questions = prepareQuizData(rawQuestions);
+      const letters = ["A", "B", "C", "D", "E"];
+      let currentIndex = 0;
+      let userAnswers = new Array(questions.length).fill(null);
+      let revealedQuestions = new Array(questions.length).fill(false);
+      let isSubmitted = false;
+      let studyMode = false;
+
+      const elWelcomePopup = document.getElementById("welcomePopup");
+      const elBtnClosePopup = document.getElementById("btnClosePopup");
+      const elBtnStartQuiz = document.getElementById("btnStartQuiz");
+      const elBtnOpenDonate = document.getElementById("btnOpenDonate");
+
+      const elResultScreen = document.getElementById("resultScreen");
+      const elQuizMainGrid = document.getElementById("quizMainGrid");
+      const elMobileToolbar = document.getElementById("mobileToolbar");
+
+      const elQuestionBadge = document.getElementById("questionBadge");
+      const elQuestionTopic = document.getElementById("questionTopic");
+      const elQuestionText = document.getElementById("questionText");
+      const elOptionsList = document.getElementById("optionsList");
+      const elFinishPrompt = document.getElementById("finishPrompt");
+      const elFinishPromptText = document.getElementById("finishPromptText");
+      const elBtnPromptSeeScore = document.getElementById("btnPromptSeeScore");
+
+      const elExplanationBox = document.getElementById("explanationBox");
+      const elFormulaText = document.getElementById("formulaText");
+      const elExplanationSteps = document.getElementById("explanationSteps");
+      const elNavGrid = document.getElementById("navGrid");
+
+      const elProgressFill = document.getElementById("progressFill");
+      const elAnsweredLabel = document.getElementById("answeredLabel");
+      const elPercentLabel = document.getElementById("percentLabel");
+      const elMobileProgressFill = document.getElementById("mobileProgressFill");
+      const elMobileAnsweredLabel = document.getElementById("mobileAnsweredLabel");
+      const elMobilePercentLabel = document.getElementById("mobilePercentLabel");
+
+      const elBtnPrev = document.getElementById("btnPrev");
+      const elBtnNext = document.getElementById("btnNext");
+      const elBtnNextLabel = document.getElementById("btnNextLabel");
+      const elBtnCheckSingle = document.getElementById("btnCheckSingle");
+      const elBtnToggleStudy = document.getElementById("btnToggleStudy");
+      const elStudyBtnLabel = document.getElementById("studyBtnLabel");
+      const elBtnHeaderGrade = document.getElementById("btnHeaderGrade");
+      const elHeaderGradeLabel = document.getElementById("headerGradeLabel");
+
+      const elSidebarDrawer = document.getElementById("sidebarDrawer");
+      const elBtnOpenNavDrawer = document.getElementById("btnOpenNavDrawer");
+      const elBtnCloseNavDrawer = document.getElementById("btnCloseNavDrawer");
+      const elBtnDrawerSeeScore = document.getElementById("btnDrawerSeeScore");
+      const elBtnDrawerReset = document.getElementById("btnDrawerReset");
+      const elBtnReviewAnswers = document.getElementById("btnReviewAnswers");
+      const elBtnResetFromResult = document.getElementById("btnResetFromResult");
+
+      function openWelcomePopup() {
+        elWelcomePopup.classList.add("open");
+      }
+
+      function closeWelcomePopup() {
+        elWelcomePopup.classList.remove("open");
+      }
+
+      elBtnClosePopup.addEventListener("click", closeWelcomePopup);
+      elBtnStartQuiz.addEventListener("click", closeWelcomePopup);
+      elBtnOpenDonate.addEventListener("click", openWelcomePopup);
+      elWelcomePopup.addEventListener("click", function (e) {
+        if (e.target === elWelcomePopup) closeWelcomePopup();
+      });
+
+      elBtnOpenNavDrawer.addEventListener("click", function () {
+        elSidebarDrawer.classList.add("mobile-open");
+      });
+
+      elBtnCloseNavDrawer.addEventListener("click", function () {
+        elSidebarDrawer.classList.remove("mobile-open");
+      });
+
+      elSidebarDrawer.addEventListener("click", function (e) {
+        if (e.target === elSidebarDrawer) {
+          elSidebarDrawer.classList.remove("mobile-open");
+        }
+      });
+
+      function getCheckSvg() {
+        return `<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>`;
+      }
+
+      function getCrossSvg() {
+        return `<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>`;
+      }
+
+      function showResultScreen() {
+        isSubmitted = true;
+        elSidebarDrawer.classList.remove("mobile-open");
+
+        let correct = 0;
+        let wrong = 0;
+        let empty = 0;
+
+        userAnswers.forEach(function (ans, idx) {
+          const correctIdx = decodeKey(questions[idx].k);
+          if (ans === null) {
+            empty++;
+          } else if (ans === correctIdx) {
+            correct++;
+          } else {
+            wrong++;
+          }
+        });
+
+        const score = Math.round((correct / questions.length) * 100);
+        document.getElementById("scoreValue").textContent = score;
+        document.getElementById("correctCount").textContent = `${correct} Benar`;
+        document.getElementById("wrongCount").textContent = `${wrong} Salah`;
+        document.getElementById("emptyCount").textContent = `${empty} Kosong`;
+
+        let predicate = "Perlu Latihan Lagi";
+        if (score >= 90) predicate = "Sangat Memuaskan";
+        else if (score >= 75) predicate = "Tuntas & Baik";
+        else if (score >= 60) predicate = "Cukup Baik";
+        document.getElementById("gradePredicate").textContent = predicate;
+
+        elQuizMainGrid.style.display = "none";
+        elMobileToolbar.style.display = "none";
+        elResultScreen.classList.add("visible");
+        elHeaderGradeLabel.textContent = "Lihat Nilai";
+
+        window.scrollTo({ top: 0, behavior: "smooth" });
+      }
+
+      function returnToQuizReview(targetIndex) {
+        elResultScreen.classList.remove("visible");
+        elQuizMainGrid.style.display = "";
+        elMobileToolbar.style.display = "";
+        currentIndex = typeof targetIndex === "number" ? targetIndex : 0;
+        renderQuestion();
+        window.scrollTo({ top: 0, behavior: "smooth" });
+      }
+
+      function resetAll() {
+        questions = prepareQuizData(rawQuestions);
+        currentIndex = 0;
+        userAnswers = new Array(questions.length).fill(null);
+        revealedQuestions = new Array(questions.length).fill(false);
+        isSubmitted = false;
+        studyMode = false;
+        elBtnToggleStudy.classList.remove("active");
+        elStudyBtnLabel.textContent = "Pembahasan";
+        elSidebarDrawer.classList.remove("mobile-open");
+
+        elResultScreen.classList.remove("visible");
+        elQuizMainGrid.style.display = "";
+        elMobileToolbar.style.display = "";
+
+        updateProgress();
+        renderQuestion();
+        window.scrollTo({ top: 0, behavior: "smooth" });
+      }
+
+      function renderNavGrid() {
+        elNavGrid.innerHTML = "";
+        questions.forEach(function (_, idx) {
+          const btn = document.createElement("button");
+          btn.type = "button";
+          btn.className = "nav-num";
+          btn.textContent = idx + 1;
+          if (idx === currentIndex) btn.classList.add("current");
+
+          if (isSubmitted) {
+            const correctIdx = decodeKey(questions[idx].k);
+            if (userAnswers[idx] === correctIdx) {
+              btn.classList.add("graded-correct");
+            } else if (userAnswers[idx] !== null) {
+              btn.classList.add("graded-wrong");
+            }
+          } else if (userAnswers[idx] !== null) {
+            btn.classList.add("answered");
+          }
+
+          btn.addEventListener("click", function () {
+            currentIndex = idx;
+            elSidebarDrawer.classList.remove("mobile-open");
+            renderQuestion();
+          });
+          elNavGrid.appendChild(btn);
+        });
+      }
+
+      function updateProgress() {
+        const answeredCount = userAnswers.filter(function (a) { return a !== null; }).length;
+        const pct = Math.round((answeredCount / questions.length) * 100);
+
+        elProgressFill.style.width = `${pct}%`;
+        elAnsweredLabel.textContent = `${answeredCount} / ${questions.length} Terjawab`;
+        elPercentLabel.textContent = `${pct}%`;
+
+        elMobileProgressFill.style.width = `${pct}%`;
+        elMobileAnsweredLabel.textContent = `${answeredCount}/${questions.length} Terjawab`;
+        elMobilePercentLabel.textContent = `${pct}%`;
+      }
+
+      function renderQuestion() {
+        const item = questions[currentIndex];
+        const correctIdx = decodeKey(item.k);
+        const selected = userAnswers[currentIndex];
+        const showKey = isSubmitted || studyMode || revealedQuestions[currentIndex];
+        const answeredCount = userAnswers.filter(function (a) { return a !== null; }).length;
+        const allAnswered = answeredCount === questions.length;
+        const isLastQuestion = currentIndex === questions.length - 1;
+
+        elQuestionBadge.textContent = `Soal ${currentIndex + 1} dari ${questions.length}`;
+        elQuestionTopic.textContent = item.topic;
+        elQuestionText.innerHTML = item.q;
+
+        elOptionsList.innerHTML = "";
+        item.options.forEach(function (optText, optIdx) {
+          const btn = document.createElement("button");
+          btn.type = "button";
+          btn.className = "option-item";
+
+          let statusIcon = "";
+
+          if (showKey) {
+            btn.classList.add("locked");
+            if (optIdx === correctIdx) {
+              btn.classList.add("correct");
+              statusIcon = getCheckSvg();
+            } else if (selected === optIdx && selected !== correctIdx) {
+              btn.classList.add("wrong");
+              statusIcon = getCrossSvg();
+            }
+          } else if (selected === optIdx) {
+            btn.classList.add("selected");
+          }
+
+          btn.innerHTML = `
+            <span class="option-letter">${letters[optIdx]}</span>
+            <span class="option-label">${optText}</span>
+            <span class="option-status-icon">${statusIcon}</span>
+          `;
+
+          btn.addEventListener("click", function () {
+            if (isSubmitted) return;
+            userAnswers[currentIndex] = optIdx;
+            updateProgress();
+            renderQuestion();
+          });
+
+          elOptionsList.appendChild(btn);
+        });
+
+        if (!isSubmitted && (allAnswered || (isLastQuestion && selected !== null))) {
+          elFinishPromptText.textContent = allAnswered
+            ? `Seluruh ${questions.length} soal telah terjawab. Lanjut untuk melihat nilai akhir?`
+            : `Kamu sudah di soal terakhir (${answeredCount}/${questions.length} terjawab).`;
+          elFinishPrompt.classList.add("visible");
+        } else {
+          elFinishPrompt.classList.remove("visible");
+        }
+
+        if (showKey) {
+          elFormulaText.innerHTML = `Konsep Kunci: ${item.formula}`;
+          elExplanationSteps.innerHTML = `<strong>Kunci (${letters[correctIdx]}):</strong> ${item.steps}`;
+          elExplanationBox.classList.add("visible");
+        } else {
+          elExplanationBox.classList.remove("visible");
+        }
+
+        elBtnPrev.disabled = currentIndex === 0;
+
+        if (isLastQuestion) {
+          elBtnNext.disabled = false;
+          elBtnNext.classList.add("success");
+          elBtnNextLabel.textContent = "Lihat Nilai";
+        } else {
+          elBtnNext.disabled = false;
+          elBtnNext.classList.remove("success");
+          elBtnNextLabel.textContent = "Selanjutnya";
+        }
+
+        renderNavGrid();
+      }
+
+      elBtnPrev.addEventListener("click", function () {
+        if (currentIndex > 0) {
+          currentIndex--;
+          renderQuestion();
+        }
+      });
+
+      elBtnNext.addEventListener("click", function () {
+        if (currentIndex < questions.length - 1) {
+          currentIndex++;
+          renderQuestion();
+        } else {
+          showResultScreen();
+        }
+      });
+
+      elBtnCheckSingle.addEventListener("click", function () {
+        revealedQuestions[currentIndex] = !revealedQuestions[currentIndex];
+        renderQuestion();
+      });
+
+      elBtnToggleStudy.addEventListener("click", function () {
+        studyMode = !studyMode;
+        elBtnToggleStudy.classList.toggle("active", studyMode);
+        elStudyBtnLabel.textContent = studyMode ? "Pembahasan Aktif" : "Pembahasan";
+        if (elResultScreen.classList.contains("visible")) {
+          returnToQuizReview(currentIndex);
+        } else {
+          renderQuestion();
+        }
+      });
+
+      elBtnHeaderGrade.addEventListener("click", showResultScreen);
+      elBtnPromptSeeScore.addEventListener("click", showResultScreen);
+      elBtnDrawerSeeScore.addEventListener("click", showResultScreen);
+
+      elBtnReviewAnswers.addEventListener("click", function () { returnToQuizReview(0); });
+      elBtnResetFromResult.addEventListener("click", resetAll);
+      elBtnDrawerReset.addEventListener("click", resetAll);
+
+      document.addEventListener("keydown", function (e) {
+        if (e.key === "Escape") {
+          if (elWelcomePopup.classList.contains("open")) {
+            closeWelcomePopup();
+            return;
+          }
+          if (elSidebarDrawer.classList.contains("mobile-open")) {
+            elSidebarDrawer.classList.remove("mobile-open");
+            return;
+          }
+        }
+        if (elWelcomePopup.classList.contains("open") || elResultScreen.classList.contains("visible")) return;
+
+        if (e.key === "ArrowRight") {
+          if (currentIndex < questions.length - 1) {
+            currentIndex++;
+            renderQuestion();
+          } else {
+            showResultScreen();
+          }
+        } else if (e.key === "ArrowLeft" && currentIndex > 0) {
+          currentIndex--;
+          renderQuestion();
+        } else if (!isSubmitted && !e.ctrlKey && !e.metaKey && !e.altKey) {
+          const keyUpper = e.key.toUpperCase();
+          const optIdx = letters.indexOf(keyUpper);
+          if (optIdx !== -1) {
+            userAnswers[currentIndex] = optIdx;
+            updateProgress();
+            renderQuestion();
+          }
+        }
+      });
+
+      window.addEventListener("DOMContentLoaded", function () {
+        openWelcomePopup();
+      });
+
+      updateProgress();
+      renderQuestion();
+    })();
+  </script>
+</body>
+</html>
